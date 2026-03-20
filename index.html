@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GigShield AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>GigShield AI</h1>
+
+    <label>Weather</label>
+    <select id="weather">
+        <option value="normal">Normal</option>
+        <option value="rain">Rain</option>
+        <option value="storm">Storm</option>
+    </select>
+
+    <label>Temperature (°C)</label>
+    <input type="number" id="temperature" placeholder="e.g. 42">
+
+    <label>AQI</label>
+    <input type="number" id="aqi" placeholder="e.g. 350">
+
+    <label>Movement Score (0–5)</label>
+    <input type="number" id="movement" placeholder="e.g. 3">
+
+    <button onclick="checkClaim()">Check Claim</button>
+
+    <h3 id="result"></h3>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
